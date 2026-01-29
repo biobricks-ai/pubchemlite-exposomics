@@ -1,0 +1,62 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "cid",
+          "titles": "PubChem CID",
+          "dc:description": "PubChem Compound Identifier",
+          "datatype": "integer",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000446",
+          "required": true
+        },
+        {
+          "name": "isosmiles",
+          "titles": "Isomeric SMILES",
+          "dc:description": "Isomeric Simplified Molecular-Input Line-Entry System string",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "inchi",
+          "titles": "InChI",
+          "dc:description": "International Chemical Identifier",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000113"
+        },
+        {
+          "name": "inchikey",
+          "titles": "InChIKey",
+          "dc:description": "Hashed International Chemical Identifier",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000059"
+        },
+        {
+          "name": "molecularformula",
+          "titles": "Molecular Formula",
+          "dc:description": "Molecular formula of the compound",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000037"
+        },
+        {
+          "name": "monoisotopicmass",
+          "titles": "Monoisotopic Mass",
+          "dc:description": "Monoisotopic mass of the compound",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000216"
+        },
+        {
+          "name": "toxicityinfo",
+          "titles": "Toxicity Info",
+          "dc:description": "Count of toxicity information available",
+          "datatype": "integer"
+        }
+      ],
+      "primaryKey": "cid",
+      "aboutUrl": "http://rdf.ncbi.nlm.nih.gov/pubchem/compound/{cid}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}

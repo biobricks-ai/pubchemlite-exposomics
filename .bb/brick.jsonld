@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "pubchemlite-exposomics",
+  "schema:description": "PubChemLite for Exposomics is a subset of PubChem designed to be small enough for local database use while capturing the compounds most relevant for exposomics and metabolomics. It selects compounds annotated with relevant classifications such as AgroChemInfo, BioAgroChemInfo, DrugMedicinalInfo, FoodRelated, PharmacoInfo, SafetyInfo, ToxicityInfo, KnownUse, DisorderDisease, and Identification. This dataset is generated from PubChem and helps in prioritizing compound identification in non-targeted analysis.",
+  "schema:keywords": ["exposomics", "metabolomics", "chemistry", "toxicology", "pubchem", "compound-annotation"],
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "2.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}
