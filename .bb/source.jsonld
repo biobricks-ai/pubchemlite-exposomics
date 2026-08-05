@@ -1,0 +1,44 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/pubchemlite-exposomics",
+  "dcterms:title": "PubChemLite for Exposomics",
+  "dcterms:description": "A subset of PubChem selecting compounds most relevant to exposomics and metabolomics (annotated with classifications such as AgroChemInfo, DrugMedicinalInfo, FoodRelated, ToxicityInfo, etc.). The brick downloads the PubChemLite_exposomics CSV from Zenodo record 17205446 (PubChemLite for Exposomics, Schymanski et al.), which is released under CC BY 4.0.",
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "dcterms:creator": "Emma L. Schymanski et al.",
+  "dcterms:publisher": "Zenodo (University of Luxembourg LCSB / NIH-NLM-NCBI)",
+  "dcterms:bibliographicCitation": "Schymanski, E. L., et al. PubChemLite for Exposomics. Zenodo. doi:10.5281/zenodo.17205446",
+  "dcterms:identifier": "https://doi.org/10.5281/zenodo.17205446",
+  "biobricks:licenseName": "CC BY 4.0",
+  "biobricks:licenseClass": "attribution",
+  "biobricks:merckCommercialUse": "permitted",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "https://zenodo.org/api/records/17205446",
+      "quote": "\"license\": \"cc-by-4.0\"  (Zenodo record 17205446, title \"PubChemLite for Exposomics\")",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/provenance.jsonld",
+      "quote": "\"dcterms:license\": \"https://creativecommons.org/licenses/by/4.0/\" ... \"schema:name\": \"PubChemLite for Exposomics (v2.0.0)\"",
+      "confidence": "high"
+    },
+    {
+      "source": "stages/01_download.py",
+      "quote": "record_id = \"17205446\"  api_url = f\"https://zenodo.org/api/records/{record_id}\"",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by annotation agent (Claude). The download stage fetches Zenodo record 17205446; the Zenodo API returns license `cc-by-4.0`, and the brick's own .bb/brick.jsonld and .bb/provenance.jsonld already declare CC BY 4.0. Classed attribution / commercial permitted with attribution obligation to Schymanski et al.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://zenodo.org/records/17205446",
+      "dcterms:title": "PubChemLite for Exposomics",
+      "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+      "dcat:landingPage": "https://doi.org/10.5281/zenodo.17205446",
+      "dcterms:publisher": "Zenodo"
+    }
+  ]
+}
